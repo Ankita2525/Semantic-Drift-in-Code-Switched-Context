@@ -1,226 +1,317 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0B1020,22:16325B,48:24527A,73:2F74C0,100:69B3FF&text=Semantic%20Drift%20in%20Code-Switched%20Context&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Multilingual%20AI%20Data%20Pipeline%20%7C%20Code-Switched%20NLP%20%7C%20Model-Ready%20Dataset%20Preparation&descSize=17&descAlignY=60&animation=fadeIn" alt="Semantic Drift banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=270&color=gradient&customColorList=12,19,24,30&text=SEMANTIC%20DRIFT&fontColor=8FD3FF&fontSize=66&fontAlignY=34&desc=CODE-SWITCHED%20AI%20%E2%80%A2%20MULTILINGUAL%20DATA%20PIPELINES%20%E2%80%A2%20MODEL%20ROBUSTNESS&descSize=18&descAlignY=56&animation=twinkling" alt="Semantic Drift banner" />
 
-Turning noisy multilingual text into clean, structured, model-ready data for AI/ML workflows
+🌐 Multilingual AI infrastructure for transforming noisy code-switched language into reliable, model-ready data
+
+<p>
+<img src="https://img.shields.io/badge/4-AI%20Tasks-6C63FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/4-Language%20Pairs-00B8D9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/3-Data%20Splits-00A67E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CLI-Reproducible-F59E0B?style=for-the-badge" />
+</p>
 
 
 
-Data Engineering · Multilingual AI · Preprocessing · Label Alignment · Training Data Preparation · Reproducible Pipelines
+Multilingual AI · Data-Centric ML · Code-Switching · Training Data Engineering · Label Alignment · Robustness Research
 
 </div>
 
-🧠 What this project is
+<table>
+<tr>
+<td width="56%" valign="top">
 
-Semantic Drift in Code-Switched Context is a master’s-level AI/NLP data pipeline project focused on preparing multilingual, code-switched datasets for downstream machine-learning workflows.
+🚀 Why this project matters
 
-Instead of presenting this as “just an NLP notebook,” the repository is best understood as a model-enablement layer for AI systems that operate on noisy mixed-language text.
+Modern AI systems rarely receive perfectly clean language.
 
-It supports multiple language understanding tasks and transforms raw corpus files into clean, structured, ML-ready datasets.
+Real users mix languages, use slang, mention handles, paste URLs, add emojis, and switch context mid-sentence.
+
+Semantic Drift in Code-Switched Context builds the data preparation and experiment-enablement layer needed before multilingual models can be trained, evaluated, or stress-tested reliably.
+
+Instead of treating this as only an NLP preprocessing project, the repository is structured as a reusable AI/ML data pipeline for multilingual model workflows.
+
+</td>
+
+<td width="44%" valign="top">
+
+⚡ In one line
+
+NOISY MULTILINGUAL TEXT
+        ↓
+CLEAN + ALIGN
+        ↓
+STRUCTURED DATA
+        ↓
+MODEL-READY INPUTS
+
+🎯 Primary value
+
+Reliable inputs for multilingual AI experiments
+
+</td>
+</tr>
+</table>
+
+🧠 The AI/ML lens
+
+<table>
+<tr>
+<td width="25%" align="center">
+
+🌍 Multilingual
+
+Code-switched language pairs across English, Hindi, Spanish, Nepali, Arabic.
+
+</td>
+<td width="25%" align="center">
+
+🧹 Data-Centric
+
+Focuses on data quality before training, where many ML failures originate.
+
+</td>
+<td width="25%" align="center">
+
+🧬 Label-Safe
+
+Preserves token ↔ label relationships during cleaning.
+
+</td>
+<td width="25%" align="center">
+
+⚙️ Reproducible
+
+Runs through a CLI using task, language, split, and output controls.
+
+</td>
+</tr>
+</table>
+
+🌐 Multilingual task matrix
 
 <div align="center">
 
-Raw Code-Switched Data → Cleaning & Normalization → Token/Label Preservation → Processed Outputs → AI/ML Training Pipelines
+AI Task
 
-</div>
+Hindi–English
 
-🚀 Why this is valuable in AI / ML
+MSA–Egyptian Arabic
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
+Nepali–English
 
-🌍 Multilingual AI
-
-Works with code-switched language pairs, a realistic challenge in modern conversational AI, social media NLP, and multilingual model evaluation.
-
-</td>
-
-<td width="33%" valign="top" align="center">
-
-🧹 Data Quality Layer
-
-Builds the preprocessing backbone required before training or evaluating models for token classification and sequence-level tasks.
-
-</td>
-
-<td width="33%" valign="top" align="center">
-
-⚙️ Reproducible Pipeline
-
-Provides a configurable CLI-driven workflow so dataset preparation is repeatable across tasks, languages, and data splits.
-
-</td>
-</tr>
-</table>
-
-✨ Supported AI tasks
-
-This repository is structured to prepare datasets for several core language-AI tasks:
-
-Task
-
-Description
-
-LID
+Spanish–English
 
 Language Identification
 
-NER
+✅
+
+✅
+
+✅
+
+✅
 
 Named Entity Recognition
 
-POS
+✅
 
-Part-of-Speech Tagging
+✅
 
-SA
+—
+
+✅
+
+POS Tagging
+
+✅
+
+—
+
+—
+
+✅
 
 Sentiment Analysis
 
-Supported language combinations
+—
 
-Hindi–English (hineng)
+—
 
-MSA–Egyptian Arabic (msaea)
+—
 
-Nepali–English (nepeng)
+✅
 
-Spanish–English (spaeng)
+</div>
 
-This makes the project relevant to multilingual NLP, robust model training, and language-mixing analysis.
+Supported task families
 
-🔬 Core pipeline capabilities
+<div align="center">
 
-1) Dataset loading
+LID → language understandingNER → entity extractionPOS → syntactic modelingSA → sequence-level sentiment
 
-The pipeline dynamically selects a dataset split using:
+</div>
 
-task
+🔬 Pipeline architecture
 
-language pair
-
-variant (train, validation, test)
-
-2) Text normalization
-
-The preprocessing layer cleans noisy social / user-generated text by handling:
-
-Unicode normalization (NFKC)
-
-lowercasing
-
-whitespace normalization
-
-URL removal
-
-HTML tag removal
-
-mention removal
-
-hashtag removal
-
-emoji stripping
-
-3) Token-label integrity
-
-For token-level datasets, the pipeline preserves alignment between:
-
-words
-
-language IDs
-
-named-entity labels
-
-This is one of the most important parts of preparing reliable training data.
-
-4) Processed output generation
-
-Cleaned outputs are written into:
-
-data/processed/
-
-so they can be consumed by downstream ML experiments.
-
-🏗️ AI / ML system view
-
-              ┌─────────────────────────────┐
-              │ Raw code-switched datasets  │
-              └──────────────┬──────────────┘
-                             │
-                             ▼
-                ┌──────────────────────────┐
-                │ Config-driven selection  │
-                │ task + lang + split      │
-                └──────────────┬───────────┘
+┌───────────────────────────────────────────────────────────────┐
+│                      RAW DATA REGISTRY                        │
+│ task × language × train/validation/test                      │
+└──────────────────────────────┬────────────────────────────────┘
                                │
                                ▼
-                ┌──────────────────────────┐
-                │ Text preprocessing       │
-                │ normalization / cleanup  │
-                └──────────────┬───────────┘
+┌───────────────────────────────────────────────────────────────┐
+│                       DATA LOADER                             │
+│ dynamic file selection + dataframe ingestion                 │
+└──────────────────────────────┬────────────────────────────────┘
                                │
                                ▼
-                ┌──────────────────────────┐
-                │ Token-label preservation │
-                │ words / lid / ner        │
-                └──────────────┬───────────┘
+┌───────────────────────────────────────────────────────────────┐
+│                    TEXT NORMALIZATION                         │
+│ Unicode • URLs • HTML • mentions • hashtags • emojis         │
+│ whitespace normalization • lowercase                         │
+└──────────────────────────────┬────────────────────────────────┘
                                │
                                ▼
-                ┌──────────────────────────┐
-                │ Processed structured     │
-                │ AI/ML-ready datasets     │
-                └──────────────┬───────────┘
+┌───────────────────────────────────────────────────────────────┐
+│                    LABEL ALIGNMENT                            │
+│ preserve words ↔ language IDs ↔ entity labels                │
+└──────────────────────────────┬────────────────────────────────┘
                                │
                                ▼
-                ┌──────────────────────────┐
-                │ Training / evaluation /  │
-                │ robustness experiments   │
-                └──────────────────────────┘
+┌───────────────────────────────────────────────────────────────┐
+│                   PROCESSED DATA OUTPUT                       │
+│ clean CSV datasets ready for downstream model workflows      │
+└───────────────────────────────────────────────────────────────┘
 
-📌 What makes it feel industry-relevant
+🧹 What the preprocessing layer handles
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-✅ Already demonstrated
+📝 Normalize
 
-modular project structure
+Unicode NFKC
 
-reusable dataset preparation functions
+lowercase text
 
-CLI-based execution
+strip whitespace
 
-configurable preprocessing
-
-processed data output pipeline
-
-multilingual task support
-
-token-level cleaning logic
+collapse repeated spaces
 
 </td>
 
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-🔭 Strong production relevance
+🧽 Remove noise
 
-training-data preparation for AI systems
+URLs
 
-preprocessing for multilingual assistants
+HTML tags
 
-foundation for evaluation pipelines
+mentions
 
-support layer for model robustness studies
+hashtags
 
-reusable input stage for MLOps / experimentation workflows
+emojis
+
+</td>
+
+<td width="33%" valign="top">
+
+🧬 Preserve structure
+
+word tokens
+
+language IDs
+
+NER labels
+
+token-level ordering
 
 </td>
 </tr>
 </table>
 
-📂 Repository structure
+Key engineering detail: empty tokens created during cleaning are removed together with their aligned labels, reducing the risk of corrupting token-level supervision.
+
+⚙️ Config-driven experimentation
+
+The project separates dataset selection from preprocessing behavior.
+
+configs/data.yaml
+
+Defines the dataset registry across:
+
+task
+language pair
+train / validation / test
+
+configs/preprocess.yaml
+
+Defines preprocessing intent such as:
+
+unicode normalization
+lowercasing
+empty-value filtering
+output format
+
+This structure makes the pipeline easier to extend without rewriting execution logic.
+
+💻 CLI-first workflow
+
+python scripts/execute.py \
+  --task lid \
+  --lang hineng \
+  --variant train \
+  --file_format csv
+
+Example output
+
+data/processed/lid_hineng_train.csv
+
+The checked-in processed Hindi–English LID sample contains 4,823 training rows, giving the repository a concrete end-to-end pipeline artifact.
+
+🧭 Why this is more than "just NLP"
+
+<div align="center">
+
+Traditional NLP framing
+
+AI/ML systems framing
+
+clean text
+
+build reliable model inputs
+
+remove noise
+
+reduce training/evaluation contamination
+
+process labels
+
+protect supervision integrity
+
+support language tasks
+
+enable multi-task ML experiments
+
+scripts
+
+reproducible data pipeline
+
+multilingual text
+
+robustness under real-world language mixing
+
+</div>
+
+That makes the project relevant to:
+
+AI Engineer · ML Engineer · Research Engineer · Applied Scientist · NLP Engineer · Data-Centric AI / ML Platform roles
+
+📂 Clean project architecture
 
 Semantic-Drift-in-Code-Switched-Context/
 │
@@ -239,16 +330,19 @@ Semantic-Drift-in-Code-Switched-Context/
 │
 ├── data/
 │   └── processed/
+│       └── lid_hineng_train.csv
 │
 └── requirements.txt
 
-🛠️ Tech stack
+🛠️ Stack
+
+<div align="center">
 
 Layer
 
-Tools / Libraries
+Technology
 
-Language
+Core Language
 
 Python
 
@@ -260,81 +354,59 @@ Configuration
 
 YAML
 
-Pipeline Execution
+Execution
 
 argparse CLI
 
-Text Cleaning
+Text Processing
 
 regex + Unicode normalization
 
-Output Format
+Storage Format
 
 CSV
 
-Project Style
+Engineering Style
 
 modular, script-driven, reproducible
 
-▶️ How to run
+</div>
 
-Install dependencies
+<details>
+<summary><b>🔭 Production evolution</b></summary>
 
-pip install -r requirements.txt
+<br/>
 
-Execute the pipeline
+The current repository implements the data preparation foundation.
 
-python scripts/execute.py --task lid --lang hineng --variant train --file_format csv
+A stronger production evolution can build directly on top of this layer:
 
-Accepted arguments
+processed multilingual data
+        ↓
+transformer fine-tuning
+        ↓
+task-specific evaluation
+        ↓
+cross-language robustness checks
+        ↓
+semantic drift measurement
+        ↓
+experiment tracking
+        ↓
+model comparison dashboard
 
---task     = lid | ner | pos | sa
---lang     = hineng | msaea | nepeng | spaeng
---variant  = train | validation | test
---file_format = csv
+High-value additions include:
 
-🎯 Best way to present this project
+Hugging Face Transformers · XLM-R / mBERT baselines · embedding drift analysis · MLflow · data validation · unit tests · evaluation dashboards · cross-lingual robustness metrics
 
-This repository is strongest when framed as:
-
-A multilingual AI data-preparation pipeline for code-switched text, built to support model training, evaluation, and robustness studies across multiple language understanding tasks.
-
-That positioning makes it relevant for:
-
-AI / ML Engineer
-
-NLP Engineer
-
-Data Engineer (ML data pipelines)
-
-Applied Scientist
-
-Research Engineer
-
-MLOps / data-centric AI workflows
-
-🔭 Natural next upgrades
-
-If you continue developing it, strong next steps would be:
-
-add model training baselines for each task
-
-integrate embeddings / transformer fine-tuning
-
-add experiment tracking
-
-include evaluation metrics dashboards
-
-package as a reusable preprocessing module
-
-add tests and data validation checks
-
-connect it to a training pipeline for multilingual transformers
+</details>
 
 <div align="center">
 
-From language mixing → to clean structure → to model-ready intelligence
+From language mixing → to reliable ML inputs
 
-A data-centric AI project focused on multilingual robustness, preprocessing quality, and downstream ML readiness.
+RAW TEXT → NORMALIZE → ALIGN LABELS → STRUCTURE → MODEL-READY DATA
+
+Built for multilingual AI, robust model experimentation, and data-centric machine learning.
 
 </div>
